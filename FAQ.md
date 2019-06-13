@@ -11,7 +11,7 @@ Q2. When building from Source code, you get "Err:1 http://archive.ubuntu.com/ubu
    $ vim /etc/resolv.cnf
 ```
 
-Q3. Flowgate Initialize Data Failed.
+Q3. When run flowgate_init.sh, you get `Flowgate Initialize Data Failed`.
 ```
    $ rm -r /opt/vmware
    $ sudo bash flowgate_init.sh
