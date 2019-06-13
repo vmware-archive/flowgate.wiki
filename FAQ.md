@@ -3,7 +3,9 @@ If you get the above error, you can try:
 ```
    $ rm 
 ```
-2. When building from Source code, you get "resolve dns"
+2. When building from Source code, you get "Err:1 http://archive.ubuntu.com/ubuntu xenial InRelease
+  Temporary failure resolving 'archive.ubuntu.com'
+"
 
 3. Flowgate Initialize Data Failed.
 
