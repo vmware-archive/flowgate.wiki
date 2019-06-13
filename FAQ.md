@@ -3,4 +3,7 @@ If you get the above error, you can try:
 ```
    $ rm 
 ```
+2. When building from Source code, you get "resolve dns"
+
+3. Flowgate Initialize Data Failed.
 
