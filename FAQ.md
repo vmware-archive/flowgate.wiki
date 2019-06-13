@@ -10,7 +10,7 @@ If you get the above error, you can try:
 It's network connection problem.You can check your machine's `/etc/resolv.conf`.
 ```
 
-**Q3**. When run flowgate_init.sh, you get `Flowgate Initialize Data Failed`.
+**Q3**. When run flowgate_init.sh, you get `"Flowgate Initialize Data Failed"`.
 ```
    $ rm -r /opt/vmware
    $ sudo bash flowgate_init.sh
