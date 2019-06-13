@@ -1,16 +1,29 @@
-**Q1**. `"Failed to load resource: the server responded with a status of 500 ()"`.
-If you get the above error, you can try:
+**Q1**. When you deploy Flowgate and find that you cannot login. The webpage report `"Failed to load resource: the server responded with a status of 500 ()"`.
+
+This is cause by the data was not initialized correctly. 
+Solution:
+
+1. Login into the Flowgate server, change to the Flowgate directory.
+2. Execute the follow commands
 ```
-   $ docker-compose -f maven-docker-build/docker-compose.run.images.yml down
-   $ rm -r /opt/vmware
-   $ sudo bash flowgate_init.sh
+   #> sudo docker-compose -f maven-docker-build/docker-compose.run.images.yml down
+   #> sudo rm -r /opt/vmware
+   #> sudo bash flowgate_init.sh
 ```
-**Q2**. When building from Source code, if you get `"Err:1 http://archive.ubuntu.com/ubuntu xenial InRelease"`.
+3. Start Flowgate by 
 ```
-It's network connection problem.You can check your machine's `/etc/resolv.conf`.
+  #> sudo bash flowgate_run.sh
 ```
+**Q2**. When building from Source code, you find that it report timeout error.
+
+Solution:
+Please check you network be able to connect to ubuntu repo site and docker hub. It will sync package from Ubuntu repo and download images from docker hub.
 
 **Q3**. When run flowgate_init.sh, you get `"Flowgate Initialize Data Failed"`.
+
+This is caused by the Couchbase doesn't start up correctly on time. 
+
+Solution: 
 ```
    $ rm -r /opt/vmware
    $ sudo bash flowgate_init.sh
