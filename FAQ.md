@@ -1,7 +1,7 @@
 **Q1**. `"Failed to load resource: the server responded with a status of 500 ()"`.
 If you get the above error, you can try:
 ```
-   Stop all docker. Then,
+   $ docker-compose -f maven-docker-build/docker-compose.run.images.yml down
    $ rm -r /opt/vmware
    $ sudo bash flowgate_init.sh
 ```
