@@ -28,3 +28,4 @@ Solution:
    $ rm -r /opt/vmware
    $ sudo bash flowgate_init.sh
 ```
+**Q4**. If node js is already installed on your computer, please confirm that its version is 10.0.0 or higher.
