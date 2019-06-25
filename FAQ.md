@@ -27,5 +27,6 @@ Solution:
 ```
    $ rm -r /opt/vmware
    $ sudo bash flowgate_init.sh
+   $> sudo bash flowgate_run.sh
 ```
-**Q4**. If node js is already installed on your computer, please confirm that its version is 10.0.0 or higher.
+**Q4**. When you compile it from source code , please make sure the nodejs version is 10.0.0 or higher.
